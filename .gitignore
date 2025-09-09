@@ -4,5 +4,6 @@ __pycache__/
 *.pyd
 
 checkpoints/
+results/
 
 .DS_Store
